@@ -7,11 +7,11 @@ gemspec
 group :development, :test do
   gem "irb"
   gem "rake", "~> 13.0"
-  gem "pg", "~> 1.6", require: false
+  gem "pg", "~> 1.7", require: false
   gem "trilogy", "~> 2.9", require: false
-  gem "rbs", "~> 4.0", require: false
-  gem "rspec-rails", "~> 8.0"
-  gem "sqlite3", "~> 2.9"
+  gem "rbs", "~> 4.4", require: false
+  gem "rspec-rails", "~> 8.1"
+  gem "sqlite3", "~> 2.12"
   gem "standard", "~> 1.57", require: false
-  gem "webmock", "~> 3.26"
+  gem "webmock", "~> 6.0"
 end
